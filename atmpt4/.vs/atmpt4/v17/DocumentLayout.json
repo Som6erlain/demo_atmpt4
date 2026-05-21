@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\mochalovatmpt4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:mochalovatmpt4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\pages\\createeditproductpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:pages\\createeditproductpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\helpers\\dbcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:helpers\\dbcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\pages\\createeditproductpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:pages\\createeditproductpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\pages\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:pages\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\pages\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:pages\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|c:\\users\\user\\documents\\mochalov\\atmtp4\\atmpt4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CDA9236-E50E-4E45-80FB-E99155006DA5}|atmpt4.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T04:18:11.314Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbControl.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Helpers\\DbControl.cs",
+              "RelativeDocumentMoniker": "Helpers\\DbControl.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Helpers\\DbControl.cs",
+              "RelativeToolTip": "Helpers\\DbControl.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAiwHMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:36:51.046Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:06:13.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MochalovAtmpt4Context.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\MochalovAtmpt4Context.cs",
+              "RelativeDocumentMoniker": "MochalovAtmpt4Context.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\MochalovAtmpt4Context.cs",
+              "RelativeToolTip": "MochalovAtmpt4Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:06:09.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T07:06:08.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateEditProductpage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\CreateEditProductpage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateEditProductpage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\CreateEditProductpage.xaml.cs",
+              "RelativeToolTip": "Pages\\CreateEditProductpage.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:18:47.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateEditProductpage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\CreateEditProductpage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CreateEditProductpage.xaml",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\CreateEditProductpage.xaml",
+              "RelativeToolTip": "Pages\\CreateEditProductpage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T06:18:28.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T05:26:52.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\ProductsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ProductsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\ProductsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ProductsPage.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAwGsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:55:31.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\ProductsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ProductsPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Documents\\mochalov\\atmtp4\\atmpt4\\Pages\\ProductsPage.xaml",
+              "RelativeToolTip": "Pages\\ProductsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-21T04:54:57.906Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

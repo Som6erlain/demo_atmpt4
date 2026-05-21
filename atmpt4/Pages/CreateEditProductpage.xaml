@@ -1,0 +1,116 @@
+﻿<Page x:Class="atmpt4.Pages.CreateEditProductpage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:atmpt4.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Управление товаром" FontFamily="Times New Roman" FontSize="16" Background="#FFF">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition Width="10*"></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="10*"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Button Grid.Column="0" Grid.Row="0" Click="OnGoBack" Style="{StaticResource ButtonLink}">Назад</Button>
+
+        <ScrollViewer Grid.Column="1" Grid.Row="0" Grid.RowSpan="3" VerticalScrollBarVisibility="Hidden">
+            <StackPanel>
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Артикул:</TextBlock>
+                    <TextBox x:Name="ArticleBox"></TextBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}" Orientation="Horizontal">
+                    <TextBlock x:Name="ImageName">Выберите изображение:</TextBlock>
+                    <Button Click="OnUpload" Style="{StaticResource MainButton}" Margin="10 0">Обзор</Button>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Наименование:</TextBlock>
+                    <ComboBox x:Name="ProductNamingBox" SelectedIndex="0">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Name}"></TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Категория:</TextBlock>
+                    <ComboBox x:Name="CategoryBox" SelectedIndex="0">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Name}"></TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Описание товара</TextBlock>
+                    <TextBox x:Name="DescriptionBox"></TextBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Произоводитель:</TextBlock>
+                    <ComboBox x:Name="ManufacturerBox" SelectedIndex="0">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Name}"></TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Поставщик:</TextBlock>
+                    <ComboBox x:Name="SupplierBox" SelectedIndex="0">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Name}"></TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Цена</TextBlock>
+                    <TextBox x:Name="PriceBox"></TextBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Единица измерения:</TextBlock>
+                    <ComboBox x:Name="MeasureUnitBox" SelectedIndex="0">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Name}"></TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Количество на складе</TextBlock>
+                    <TextBox x:Name="QuantityBox"></TextBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Скидка</TextBlock>
+                    <TextBox x:Name="DiscountBox"></TextBox>
+                </StackPanel>
+
+                <Button Click="OnSave" Style="{StaticResource MainButton}" Margin="0 20">Сохранить</Button>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

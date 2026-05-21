@@ -1,0 +1,54 @@
+﻿<Window x:Class="atmpt4.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:atmpt4"
+        mc:Ignorable="d"
+        Title="Войти в аккаунт" Height="550" Width="350" Icon="/Assets/Icon.ico" FontSize="16" FontFamily="Times New Roman">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition Width="6*"></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="9*"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Column="1" Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition Height="5*"></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Image Source="/Assets/Icon.png" Margin="5"></Image>
+                <TextBlock Style="{StaticResource Logo}">ООО "Обувь"</TextBlock>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" VerticalAlignment="Top">
+                <TextBlock Style="{StaticResource Title}" Margin="0 20">Авторизация</TextBlock>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Логин:</TextBlock>
+                    <TextBox Text="94d5ous@gmail.com" x:Name="LoginBox"></TextBox>
+                </StackPanel>
+
+                <StackPanel Style="{StaticResource InputBlock}">
+                    <TextBlock>Пароль:</TextBlock>
+                    <PasswordBox Password="uzWC67" x:Name="PasswordBox"></PasswordBox>
+                </StackPanel>
+
+                <TextBlock x:Name="ErrorBlock" Visibility="Hidden" Margin="5 10 0 0" Foreground="Tomato"></TextBlock>
+
+                <Button x:Name="OnAuthButton" Click="OnAuth" Style="{StaticResource MainButton}" MaxWidth="150" Margin="5 20 0 0">Войти</Button>
+            </StackPanel>
+        </Grid>
+
+        <Button Grid.Column="1" Grid.Row="2" Style="{StaticResource ButtonLink}" Click="OnGuest">Войти как гость</Button>
+    </Grid>
+</Window>
